@@ -1,0 +1,12 @@
+{
+    "offsets": {
+        "dwLocalPlayer": "0xDEA964",
+        "dwEntityList": "0x4DFFEF4",
+        "dwGlowObjectManager": "0x535AA70",
+        "dwForceJump": "0x52BBC9C",
+        "m_fFlags": "0x104",
+        "m_iTeamNum": "0xF4",
+        "m_bSpotted": "0x93E"
+    },
+    "settings": { "fov": 2.5 }
+}
